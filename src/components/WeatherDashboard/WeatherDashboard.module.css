@@ -1,0 +1,85 @@
+.dashboard {
+  min-height: 100vh;
+  padding: 2rem;
+  transition: background 0.6s ease, color 0.6s ease;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.grid > section {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 1.5rem;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  box-shadow: 0 18px 42px rgba(6, 10, 25, 0.35);
+}
+
+.theme-clear-day {
+  background: linear-gradient(135deg, #bcdffb 0%, #fbdcf6 100%);
+  color: #13253f;
+}
+
+.theme-clear-night {
+  background: linear-gradient(135deg, #13233a 0%, #3a5972 100%);
+}
+
+.theme-cloudy {
+  background: linear-gradient(135deg, #92a1b9 0%, #e2e7f1 100%);
+  color: #172032;
+}
+
+.theme-rain {
+  background: linear-gradient(135deg, #2f3f55 0%, #9aa9b5 100%);
+}
+
+.theme-thunder {
+  background: linear-gradient(135deg, #1b2739 0%, #314968 100%);
+}
+
+.theme-snow {
+  background: linear-gradient(135deg, #9fc1e8 0%, #d6faff 100%);
+  color: #122136;
+}
+
+.theme-fog {
+  background: linear-gradient(135deg, #576a69 0%, #efe3c5 100%);
+  color: #1a1a1a;
+}
+
+@media (max-width: 1024px) {
+  .dashboard {
+    padding: 1.5rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 1rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .grid > section {
+    padding: 1.25rem;
+  }
+}

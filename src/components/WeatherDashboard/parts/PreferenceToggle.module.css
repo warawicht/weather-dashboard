@@ -1,0 +1,53 @@
+.wrapper {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  box-shadow: 0 12px 28px rgba(6, 10, 25, 0.25);
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.toggle {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  padding: 0.25rem;
+}
+
+.option {
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.option:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.active {
+  background: rgba(255, 255, 255, 0.8);
+  color: #111827;
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,183 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+}
+
+.form {
+  width: 100%;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.inputContainer input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.12);
+  color: inherit;
+  box-shadow: 0 15px 30px rgba(6, 10, 25, 0.25);
+}
+
+.inputContainer input:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.55);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.18);
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.primary,
+.secondary {
+  border: none;
+  padding: 0.65rem 1.1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 12px 28px rgba(6, 10, 25, 0.25);
+}
+
+.primary {
+  background: rgba(255, 255, 255, 0.92);
+  color: #111827;
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.18);
+  color: inherit;
+}
+
+.dropdown {
+  position: relative;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 320px;
+  overflow: auto;
+  box-shadow: 0 18px 42px rgba(6, 10, 25, 0.35);
+}
+
+.dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.dropdown li button {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: inherit;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.dropdown li button:hover {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.dropdownInfo,
+.dropdownError {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.dropdownError {
+  color: #ffc9c9;
+}
+
+.history {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 0.75rem;
+}
+
+.historyHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin-bottom: 0.5rem;
+}
+
+.historyActions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.historyActions button {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.historyActions button:hover {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.active {
+  padding: 0.15rem 0.4rem;
+  border-radius: 8px;
+  background: rgba(76, 175, 80, 0.2);
+  color: #a5ffb5;
+}
+
+.errorBanner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(220, 53, 69, 0.16);
+  border: 1px solid rgba(220, 53, 69, 0.35);
+  border-radius: 14px;
+}
+
+.errorActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.errorActions button {
+  border: none;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  color: inherit;
+  cursor: pointer;
+}
+
+.errorActions button:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+  }
+
+  .errorBanner {
+    flex-direction: column;
+  }
+}

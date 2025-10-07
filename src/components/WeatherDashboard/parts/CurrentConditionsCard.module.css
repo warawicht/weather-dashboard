@@ -1,0 +1,81 @@
+.card {
+  grid-column: span 7;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.timestamp {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.icon {
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.loading {
+  opacity: 0.8;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+}
+
+.temperature {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.value {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 1rem;
+  text-transform: capitalize;
+  opacity: 0.85;
+}
+
+.feelsLike {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.highLow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .card {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

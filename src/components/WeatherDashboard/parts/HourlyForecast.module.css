@@ -1,0 +1,34 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 28px rgba(6, 10, 25, 0.25);
+}
+
+.time {
+  font-weight: 600;
+}
+
+.icon {
+  font-size: 1.8rem;
+}
+
+.temp {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.precip,
+.wind {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
